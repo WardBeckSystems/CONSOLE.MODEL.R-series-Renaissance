@@ -1,0 +1,57 @@
+{
+ "drawing": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-04-005.jpg",
+ "version": 1,
+ "trace": "_traces/1195df9ccee670af.svg",
+ "sheet": {
+  "number": "940238-04-005",
+  "title": "",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 180,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [18.6, 0.0, 293.6, 431.8],
+ "outlines": {
+  "line": {"rings": 167, "straight": {"n": 1645, "mm": 5139.3}, "curved": {"n": 331, "mm": 541.7}},
+  "text": {"rings": 46, "straight": {"n": 286, "mm": 272.5}, "curved": {"n": 109, "mm": 143.8}}
+ },
+ "circles": [
+  {"c": [168.6, 13.4], "r": 3.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [167.9, 424.4], "r": 3.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [168.4, 27.9], "r": 2.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [167.9, 409.8], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [168.0, 242.3], "r": 2.4, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [175.3, 392.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [175.3, 362.4], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [175.3, 377.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [175.3, 317.4], "r": 1.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [167.9, 424.4], "r": 1.1, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [150.9, 307.0, 167.8, 402.7], "w": 16.8, "h": 95.6, "from": "ring"},
+  {"mm": [153.7, 307.2, 164.9, 402.2], "w": 11.2, "h": 95.0, "from": "ring"},
+  {"mm": [171.4, 388.4, 179.2, 396.2], "w": 7.8, "h": 7.8, "from": "ring"},
+  {"mm": [171.4, 373.5, 179.2, 381.3], "w": 7.8, "h": 7.8, "from": "ring"},
+  {"mm": [171.4, 358.4, 179.2, 366.2], "w": 7.8, "h": 7.8, "from": "ring"},
+  {"mm": [171.4, 343.5, 179.2, 351.3], "w": 7.8, "h": 7.8, "from": "ring"},
+  {"mm": [171.4, 328.6, 179.2, 336.2], "w": 7.8, "h": 7.6, "from": "ring"},
+  {"mm": [170.3, 312.0, 180.7, 322.3], "w": 10.3, "h": 10.3, "from": "ring"},
+  {"mm": [171.4, 313.5, 179.2, 321.3], "w": 7.8, "h": 7.8, "from": "ring"},
+  {"mm": [30.0, 79.0, 32.4, 81.2], "w": 2.4, "h": 2.2, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [{"c": [175.3, 332.4], "r": 1.0, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout 940238-04-005, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px), turned 180°",
+  "- **Ink extent:** 19–294 mm across, 0–432 mm up",
+  "- **Outlines:** line 167 rings, 1,645 straight (5,139 mm) / 331 curved (542 mm); text 46 rings, 286 straight (272 mm) / 109 curved (144 mm)",
+  "- **Circles and arcs:** 10 circles, 0 arcs; largest r 3.6 @ (168.6, 13.4), r 3.6 @ (167.9, 424.4), r 2.7 @ (168.4, 27.9), r 2.6 @ (167.9, 409.8)",
+  "- **Closed boxes:** 10",
+  "- **Dots (junctions):** 1"
+ ]
+}
