@@ -18,7 +18,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Circles and arcs:** 16 circles, 0 arcs; largest r 4.4 @ (289.9, 249.3), r 4.4 @ (290.0, 209.9), r 4.4 @ (218.7, 261.1), r 4.4 @ (218.8, 181.1)
 - **Closed boxes:** 65
 
-Every curve, box, word and wire group: [1994 - Renaisance - 14-295-06-001 - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT (traced).json](1994%20-%20Renaisance%20-%2014-295-06-001%20-%20OPTO-ISOLATOR%20ASSEMBLY%20COMPONENT%20LAYOUT%20%28traced%29.json) (the CAD file: `1994 - Renaisance - 14-295-06-001 - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT (traced).dxf`).
+Every curve, box, word and wire group: [1994 - Renaisance - [DWG 14-295-06-001] - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT (traced).json](1994%20-%20Renaisance%20-%20%5BDWG%2014-295-06-001%5D%20-%20OPTO-ISOLATOR%20ASSEMBLY%20COMPONENT%20LAYOUT%20%28traced%29.json) (the CAD file: `1994 - Renaisance - [DWG 14-295-06-001] - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT (traced).dxf`).
 
 ## Full text
 
@@ -32,5 +32,5 @@ g h IW { 1
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-06-001 - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT.jpg","sha256":"b9f58d6753f8e922995e41b761bef93ee21481e67ed88ff7f44fb4389821c725","kind":"console","models":["Renaisance"],"year":1994,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-295-06-001","type":"component layout","title":"Opto-Isolator Assembly Component Layout"}],"text":["%7","83 1 8","2 ILDI","5","1","83 1 8","2& ILDI","1 g J","83 1 8","23 ILDI","9","1","dd 8F 1 8","2 ILDI","5 J","9","h","1 @"]}],"drawing":{"svg":"_traces/b9f58d6753f8e922.svg","viewBox":[2000,1414],"rotate":270,"number":"14-295-06-001","title":"Opto-Isolator Assembly Component Layout","dtype":"06","outlines":"see _traces/b9f58d6753f8e922.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1990-1999/Renaisance/1994 - Renaisance - [DWG 14-295-06-001] - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT.jpg","sha256":"b9f58d6753f8e922995e41b761bef93ee21481e67ed88ff7f44fb4389821c725","kind":"console","models":["Renaisance"],"year":1994,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-295-06-001","type":"component layout","title":"Opto-Isolator Assembly Component Layout"}],"text":["%7","83 1 8","2 ILDI","5","1","83 1 8","2& ILDI","1 g J","83 1 8","23 ILDI","9","1","dd 8F 1 8","2 ILDI","5 J","9","h","1 @"]}],"drawing":{"svg":"_traces/b9f58d6753f8e922.svg","viewBox":[2000,1414],"rotate":270,"number":"14-295-06-001","title":"Opto-Isolator Assembly Component Layout","dtype":"06","outlines":"see _traces/b9f58d6753f8e922.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```

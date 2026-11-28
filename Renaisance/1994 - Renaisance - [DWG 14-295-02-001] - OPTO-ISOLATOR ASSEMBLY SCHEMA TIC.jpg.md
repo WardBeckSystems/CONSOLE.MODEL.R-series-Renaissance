@@ -21,7 +21,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Dots (junctions):** 1
 - **Wiring (first pass):** 58 connected wire groups from 378 runs, 1 dotted junctions
 
-Every curve, box, word and wire group: [1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC (traced).json](1994%20-%20Renaisance%20-%2014-295-02-001%20-%20OPTO-ISOLATOR%20ASSEMBLY%20SCHEMA%20TIC%20%28traced%29.json) (the CAD file: `1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC (traced).dxf`).
+Every curve, box, word and wire group: [1994 - Renaisance - [DWG 14-295-02-001] - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC (traced).json](1994%20-%20Renaisance%20-%20%5BDWG%2014-295-02-001%5D%20-%20OPTO-ISOLATOR%20ASSEMBLY%20SCHEMA%20TIC%20%28traced%29.json) (the CAD file: `1994 - Renaisance - [DWG 14-295-02-001] - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC (traced).dxf`).
 
 ## Full text
 
@@ -71,5 +71,5 @@ Y
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg","sha256":"91d4be929026903c48ce6800cbfa73e854794a28ee184e1f391ae3e401f5c151","kind":"console","models":["Renaisance"],"year":1994,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-295-02-001","type":"schematic","title":"Opto-Isolator Assembly Schema Tic"}],"text":["2","3 9","232 22 8","J 3 7","59 g3","232 8 832 847","1 JI","8 1","2","9 9","282 838 8 832","Ji 8] 7 8]","35 g3","J 332 8f7 2 J 832 8+7","1","9","H 1"]}],"drawing":{"svg":"_traces/91d4be929026903c.svg","viewBox":[2000,1414],"rotate":270,"number":"14-295-02-001","title":"Opto-Isolator Assembly Schema Tic","dtype":"02","outlines":"see _traces/91d4be929026903c.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/91d4be929026903c.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1990-1999/Renaisance/1994 - Renaisance - [DWG 14-295-02-001] - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg","sha256":"91d4be929026903c48ce6800cbfa73e854794a28ee184e1f391ae3e401f5c151","kind":"console","models":["Renaisance"],"year":1994,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-295-02-001","type":"schematic","title":"Opto-Isolator Assembly Schema Tic"}],"text":["2","3 9","232 22 8","J 3 7","59 g3","232 8 832 847","1 JI","8 1","2","9 9","282 838 8 832","Ji 8] 7 8]","35 g3","J 332 8f7 2 J 832 8+7","1","9","H 1"]}],"drawing":{"svg":"_traces/91d4be929026903c.svg","viewBox":[2000,1414],"rotate":270,"number":"14-295-02-001","title":"Opto-Isolator Assembly Schema Tic","dtype":"02","outlines":"see _traces/91d4be929026903c.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/91d4be929026903c.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```
